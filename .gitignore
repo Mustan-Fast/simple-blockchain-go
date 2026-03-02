@@ -1,0 +1,27 @@
+# Binaries for programs and plugins
+/bin/
+
+# Build output
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Vendor
+/vendor/
+
+# Go workspace file
+go.work
+
+# Dependency directories
+pkg/
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+.log
